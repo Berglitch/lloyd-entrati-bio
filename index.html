@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Ficha e Biografia de RPG de Lloyd Entrati - Caçador de Vampiros da instituição secreta Enclave. Um registro confidencial de atividades, história e afinidades.">
+    <meta name="keywords" content="RPG, Lloyd Entrati, Caçador de Vampiros, Enclave, Ficha de Personagem, Biografia, Dark Gothic">
+    <meta name="author" content="Lloyd Entrati">
+    <title>Lloyd Entrati | Caçador de Vampiros do Enclave</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=Inter:wght@300;400;600&family=Orbitron:wght@400;700;900&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Background Canvas for Ash/Spectral Particles -->
+    <canvas id="particle-canvas"></canvas>
+
+    <!-- Scanning Overlay Effect -->
+    <div class="scanline"></div>
+
+    <div class="container">
+        <!-- HEADER -->
+        <header class="character-header animate-fade-in">
+            <div class="runic-decorator top-left"></div>
+            <div class="runic-decorator top-right"></div>
+            
+            <span class="confidential-tag">ARQUIVO CRÍTICO // ENCLAVE SEÇÃO DE SEGURANÇA</span>
+            <h1 class="character-name glow-text">Lloyd Entrati</h1>
+            <p class="character-title">"A pior geração Entrati"</p>
+            
+            <div class="runic-decorator bottom-left"></div>
+            <div class="runic-decorator bottom-right"></div>
+        </header>
+
+        <!-- MAIN LAYOUT -->
+        <main class="character-grid">
+            
+            <!-- LEFT COLUMN: PORTRAIT AND QUICK DETAILS -->
+            <section class="grid-card card-portrait animate-slide-in-left">
+                <!-- Corner Details -->
+                <span class="corner-border top-left"></span>
+                <span class="corner-border top-right"></span>
+                <span class="corner-border bottom-left"></span>
+                <span class="corner-border bottom-right"></span>
+
+                <div class="portrait-container">
+                    <div class="portrait-wrapper">
+                        <img id="character-img" src="lloyd_portrait.png" alt="Retrato de Lloyd Entrati">
+                    </div>
+                </div>
+
+                <!-- QUICK DETAILS -->
+                <div class="specs-panel">
+                    <h3 class="panel-subtitle glow-text-subtle"><i class="fa-solid fa-skull-crossbones"></i> Ficha Técnica</h3>
+                    <div class="spec-row">
+                        <span class="spec-label">Idade</span>
+                        <span class="spec-value">29 Anos</span>
+                    </div>
+                    <div class="spec-row">
+                        <span class="spec-label">Altura</span>
+                        <span class="spec-value">1,91 Metros</span>
+                    </div>
+                    <div class="spec-row">
+                        <span class="spec-label">Peso</span>
+                        <span class="spec-value">92 KG</span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- RIGHT COLUMN: BIO, HISTORY, LIKES, DISLIKES -->
+            <section class="grid-card card-content animate-slide-in-right">
+                <span class="corner-border top-left"></span>
+                <span class="corner-border top-right"></span>
+                <span class="corner-border bottom-left"></span>
+                <span class="corner-border bottom-right"></span>
+
+                <!-- BIO TABS (History / Affinities) -->
+                <nav class="bio-tabs">
+                    <button class="tab-btn active" data-tab="tab-history">
+                        <i class="fa-solid fa-cross"></i> História
+                    </button>
+                    <button class="tab-btn" data-tab="tab-affinities">
+                        <i class="fa-solid fa-skull"></i> Afinidades
+                    </button>
+                    <button class="tab-btn" data-tab="tab-peculiarities">
+                        <i class="fa-solid fa-dna"></i> Peculiaridades
+                    </button>
+                </nav>
+
+                <div class="tab-content-container">
+                    <!-- HISTORY TAB -->
+                    <div class="tab-content active" id="tab-history">
+                        <div class="lore-box">
+                            <div class="lore-header">
+                                <span class="lore-status"><i class="fa-solid fa-check-double"></i> DOSSIÊ INTEGRADO // CONFIRMADO</span>
+                            </div>
+                            <div class="lore-text">
+                                <p class="typewriter">
+                                    [ REGISTRO DE ORIGEM: LLOYD ENTRATI ]
+                                </p>
+                                <p>
+                                    Tudo começou com sangue e, provavelmente, com sangue tudo vai acabar. Se tratando de sangue, provavelmente fazem muitas luas desde que alguém com uma linhagem tão peculiar quanto a de Lloyd existiu. Sua família, os Entrati, é composta por gerações de caçadores independentes que já perseguiam as criaturas da noite mesmo antes de se aliarem ao Enclave. Caçavam por esporte, sobrevivência ou puro sadismo, acreditando fazer o trabalho de algo maior e bondoso — e futuramente, o trabalho de Deus. Enfim, a pior geração chegou e com ela um rapaz de cabelos negros e olhos esmeralda nasceu. O primeiro a ser entregue ao Enclave e provavelmente o último, já que os demais de sua casa recusavam abandonar os prazeres da carne para obedecer à luz; por isso, é considerada a pior geração.
+                                </p>
+                                <p>
+                                    Desde sua infância, o rapaz fora apresentado à tradição dos Entrati: a caça aos vermes de sangue era vista como um rito de passagem para os mais novos, significando provar para Deus que até mesmo a pior das suas criações também era digna de honrar seu santo nome. E assim foi feito. Com o conhecimento acumulado de gerações, Lloyd fora treinado para continuar o trabalho da família. Moldado de forma militar e tática, sua mente se tornou uma parede de ferro santo que se recusava a ceder contra as tentações; seu corpo, forte como o leão de Judá; seus sentidos, afiados como a lança de Miguel. Mas, talvez, houvesse algo diferente em toda essa criação perfeita: a maçã do pecado já tinha um lugar especial no coração do homem.
+                                </p>
+                                <p>
+                                    Viu coisas que nenhum adolescente de sua idade costumava ver, e sempre começava com sangue. Para ele, o sangue é vida, e algo que ameace a vida dos inocentes é o mesmo que afrontar o próprio Deus. Com o passar do tempo, o ódio cresceu, mas por algum motivo se ramificou em uma estrutura de sarcasmo e sangue frio. Sabendo do sangue corrompido que corria em suas veias, foi oferecido ao Enclave. Embora a organização aja nas sombras e não responda a nenhuma religião, para Lloyd, era a chance de se purificar e transformar a vida em uma forma ainda mais absoluta de existência. Um risco existia: poucos sobrevivem ao ritual de iniciação conhecido como Consagração. Para ele, a chance de morrer era um presente: de um lado, a chance de se tornar a ponta da lança que traz a morte às criaturas da noite; do outro, o abraço de Deus que o leva para a eternidade. Sem pensar duas vezes, ele aceitou.
+                                </p>
+                                <p>
+                                    <em>"Pelo meu nome, de meu nome e para o meu nome."</em>
+                                </p>
+                                <p>
+                                    Foi o que escutou quando abriu seus olhos depois do ritual. Sua mente eufórica com o sopro das narinas revelando o sucesso da operação. Seu sangue humano havia sido drenado e substituído pelo Sangue Benzido — uma preparação letal de sangue de vampiro, prata purificada e óleos consagrados. Agora, seu sangue pulsava com calor intenso e seus músculos estavam mais fortes do que nunca, blindados contra qualquer influência sobrenatural. A maçã podre se proliferou contra a sua sanidade, revelando o novo traço psicótico do caçador: as "tatuagens" criadas pelas veias sob a pele, que agora carregavam essa mistura divina e amaldiçoada, decoravam o corpo do rapaz.
+                                </p>
+                                <p>
+                                    Com o passar do tempo, agora um agente adulto que abandonou seu antigo nome e cortou contato com a família em prol do anonimato da ordem, muitas coisas há para falar sobre a história de Lloyd. Suas lutas, paixões proibidas, missões implacáveis executadas sem questionamentos para sua célula do Enclave e outros delírios sagrados. Dedicando-se de corpo e alma à caçada para garantir que a humanidade continue dormindo em paz, ele partiu para um novo lar, uma cidade diferente e familiar. Nova Orleans possuía vampiros que haviam quebrado as regras e ameaçado o equilíbrio da espécie. Para o Enclave, era apenas mais uma missão de contenção; mas para Lloyd Entrati, a cidade havia sido julgada e sentenciada à purificação.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- AFFINITIES TAB -->
+                    <div class="tab-content" id="tab-affinities">
+                        <div class="affinity-grid">
+                            <!-- LIKES -->
+                            <div class="affinity-card likes">
+                                <h4 class="affinity-title"><i class="fa-solid fa-circle-check"></i> Gostos</h4>
+                                <ul class="affinity-list">
+                                    <li>
+                                        <span class="bullet"></span>
+                                        <span class="text">Ver poeira de vampiro se desintegrando sob a luz solar.</span>
+                                    </li>
+                                    <li>
+                                        <span class="bullet"></span>
+                                        <span class="text">O aroma de óleos sagrados e munição purificada.</span>
+                                    </li>
+                                    <li>
+                                        <span class="bullet"></span>
+                                        <span class="text">Jogar conversa fora com os raros vampiros aturáveis antes de decidir se os mata hoje ou amanhã.</span>
+                                    </li>
+                                    <li>
+                                        <span class="bullet"></span>
+                                        <span class="text">O calor do Sangue Benzido pulsando após sobreviver à Consagração.</span>
+                                    </li>
+                                    <li>
+                                        <span class="bullet"></span>
+                                        <span class="text">Vampiros informantes que sabem seu lugar (pelo menos enquanto servirem de alguma coisa).</span>
+                                    </li>
+                                </ul>
+                            </div>
+
+                            <!-- DISLIKES -->
+                            <div class="affinity-card dislikes">
+                                <h4 class="affinity-title"><i class="fa-solid fa-circle-xmark"></i> Desgostos</h4>
+                                <ul class="affinity-list">
+                                    <li>
+                                        <span class="bullet"></span>
+                                        <span class="text">A hipocrisia e os "prazeres carnais" das gerações Entrati.</span>
+                                    </li>
+                                    <li>
+                                        <span class="bullet"></span>
+                                        <span class="text">Os que justificam a sede com discursos poéticos. Se vai morder, morda; não faça drama.</span>
+                                    </li>
+                                    <li>
+                                        <span class="bullet"></span>
+                                        <span class="text">A burocracia do Enclave que atrasa a verdadeira purificação.</span>
+                                    </li>
+                                    <li>
+                                        <span class="bullet"></span>
+                                        <span class="text">Balas de chumbo simples. Ele prefere purificação com estilo.</span>
+                                    </li>
+                                    <li>
+                                        <span class="bullet"></span>
+                                        <span class="text">Sanguessugas idiotas que não sabem esconder rastros e facilitam demais o trabalho.</span>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- PECULIARITIES TAB -->
+                    <div class="tab-content" id="tab-peculiarities">
+                        <div class="lore-box">
+                            <div class="lore-header">
+                                <span class="lore-status"><i class="fa-solid fa-dna"></i> DETECTANDO ANOMALIAS OPERACIONAIS</span>
+                            </div>
+                            <div class="lore-text">
+                                <ul class="affinity-list">
+                                    <li>
+                                        <span class="bullet"></span>
+                                        <span class="text">Possui uma marca de nascença no rosto, um traço de humanidade que contrasta brutalmente com a monstruosidade que ele se tornou.</span>
+                                    </li>
+                                    <li>
+                                        <span class="bullet"></span>
+                                        <span class="text">Ostenta o peitoral coberto por veias escuras e saltadas que se assemelham a tatuagens viscerais, uma reação física ao letal Sangue Benzido (mistura de sangue de vampiros, prata purificada e óleos) que corre em seu corpo.</span>
+                                    </li>
+                                    <li>
+                                        <span class="bullet"></span>
+                                        <span class="text">Demonstra um fanatismo religioso doentio, tratando suas caçadas como cruzadas de purificação divina, o que destoa completamente da natureza laica e burocrática do Enclave.</span>
+                                    </li>
+                                    <li>
+                                        <span class="bullet"></span>
+                                        <span class="text">Tem o hábito de usar um sarcasmo frio e sádico antes de abater suas presas, mascarando o ódio que sente pelas criaturas da noite.</span>
+                                    </li>
+                                    <li>
+                                        <span class="bullet"></span>
+                                        <span class="text">Renunciou formalmente ao seu nome e passado durante o ritual de iniciação para manter o anonimato da ordem, mas intimamente ainda carrega o peso e o orgulho distorcido da linhagem "ruim" dos Entrati.</span>
+                                    </li>
+                                    <li>
+                                        <span class="bullet"></span>
+                                        <span class="text">Enxerga o risco da própria morte como um presente absoluto, aceitando com facilidade que caçadores sangram e morrem, sem buscar qualquer riqueza ou reconhecimento que não seja o "abraço de Deus".</span>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FOOTER CARD ACTIONS -->
+                <div class="card-footer-actions">
+                    <button class="btn btn-secondary" id="btn-print">
+                        <i class="fa-solid fa-print"></i> Imprimir Registro
+                    </button>
+                    <button class="btn btn-secondary" id="btn-share">
+                        <i class="fa-solid fa-share-nodes"></i> Copiar Link
+                    </button>
+                </div>
+            </section>
+        </main>
+
+        <footer class="main-footer animate-fade-in">
+            <p>&copy; 2026 - Registro de Lloyd Entrati // Divisão de Extermínio Enclave.</p>
+        </footer>
+    </div>
+
+    <!-- Script -->
+    <script src="app.js"></script>
+</body>
+</html>
